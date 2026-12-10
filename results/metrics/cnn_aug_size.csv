@@ -1,0 +1,2 @@
+model,n_params,size_mb,pred_time_ms_per_image
+CNN augmentation,93635,1.1286163330078125,0.4713586503011317
