@@ -1,0 +1,553 @@
+model,seed,filename,condition,y_true,y_pred
+SVM gray,,paper/armadio_01.jpg,cabinet,0,2
+SVM gray,,paper/armadio_02.jpg,cabinet,0,2
+SVM gray,,paper/armadio_03.jpg,cabinet,0,2
+SVM gray,,paper/armadio_04.jpg,cabinet,0,2
+SVM gray,,paper/armadio_05.jpg,cabinet,0,2
+SVM gray,,paper/buio_01.jpg,low light,0,2
+SVM gray,,paper/buio_02.jpg,low light,0,2
+SVM gray,,paper/buio_03.jpg,low light,0,2
+SVM gray,,paper/buio_04.jpg,low light,0,2
+SVM gray,,paper/buio_05.jpg,low light,0,2
+SVM gray,,paper/scrivania_01.jpg,desk,0,2
+SVM gray,,paper/scrivania_02.jpg,desk,0,2
+SVM gray,,paper/scrivania_03.jpg,desk,0,2
+SVM gray,,paper/scrivania_04.jpg,desk,0,2
+SVM gray,,paper/scrivania_05.jpg,desk,0,2
+SVM gray,,paper/scrivania_06.jpg,desk,0,2
+SVM gray,,rock/armadio_01.jpg,cabinet,1,2
+SVM gray,,rock/armadio_02.jpg,cabinet,1,2
+SVM gray,,rock/armadio_03.jpg,cabinet,1,2
+SVM gray,,rock/armadio_04.jpg,cabinet,1,2
+SVM gray,,rock/armadio_05.jpg,cabinet,1,2
+SVM gray,,rock/buio_01.jpg,low light,1,2
+SVM gray,,rock/buio_02.jpg,low light,1,2
+SVM gray,,rock/buio_03.jpg,low light,1,2
+SVM gray,,rock/buio_04.jpg,low light,1,2
+SVM gray,,rock/buio_05.jpg,low light,1,2
+SVM gray,,rock/scrivania_01.jpg,desk,1,2
+SVM gray,,rock/scrivania_02.jpg,desk,1,2
+SVM gray,,rock/scrivania_03.jpg,desk,1,2
+SVM gray,,rock/scrivania_04.jpg,desk,1,2
+SVM gray,,rock/scrivania_05.jpg,desk,1,2
+SVM gray,,scissors/armadio_01.jpg,cabinet,2,2
+SVM gray,,scissors/armadio_02.jpg,cabinet,2,2
+SVM gray,,scissors/armadio_03.jpg,cabinet,2,2
+SVM gray,,scissors/armadio_04.jpg,cabinet,2,2
+SVM gray,,scissors/armadio_05.jpg,cabinet,2,2
+SVM gray,,scissors/buio_01.jpg,low light,2,2
+SVM gray,,scissors/buio_02.jpg,low light,2,2
+SVM gray,,scissors/buio_03.jpg,low light,2,2
+SVM gray,,scissors/buio_04.jpg,low light,2,2
+SVM gray,,scissors/buio_05.jpg,low light,2,2
+SVM gray,,scissors/scrivania_01.jpg,desk,2,2
+SVM gray,,scissors/scrivania_02.jpg,desk,2,2
+SVM gray,,scissors/scrivania_03.jpg,desk,2,2
+SVM gray,,scissors/scrivania_04.jpg,desk,2,2
+SVM gray,,scissors/scrivania_05.jpg,desk,2,2
+SVM no-bg,,paper/armadio_01.jpg,cabinet,0,2
+SVM no-bg,,paper/armadio_02.jpg,cabinet,0,2
+SVM no-bg,,paper/armadio_03.jpg,cabinet,0,2
+SVM no-bg,,paper/armadio_04.jpg,cabinet,0,2
+SVM no-bg,,paper/armadio_05.jpg,cabinet,0,2
+SVM no-bg,,paper/buio_01.jpg,low light,0,2
+SVM no-bg,,paper/buio_02.jpg,low light,0,2
+SVM no-bg,,paper/buio_03.jpg,low light,0,2
+SVM no-bg,,paper/buio_04.jpg,low light,0,2
+SVM no-bg,,paper/buio_05.jpg,low light,0,2
+SVM no-bg,,paper/scrivania_01.jpg,desk,0,2
+SVM no-bg,,paper/scrivania_02.jpg,desk,0,2
+SVM no-bg,,paper/scrivania_03.jpg,desk,0,2
+SVM no-bg,,paper/scrivania_04.jpg,desk,0,2
+SVM no-bg,,paper/scrivania_05.jpg,desk,0,2
+SVM no-bg,,paper/scrivania_06.jpg,desk,0,2
+SVM no-bg,,rock/armadio_01.jpg,cabinet,1,2
+SVM no-bg,,rock/armadio_02.jpg,cabinet,1,2
+SVM no-bg,,rock/armadio_03.jpg,cabinet,1,2
+SVM no-bg,,rock/armadio_04.jpg,cabinet,1,2
+SVM no-bg,,rock/armadio_05.jpg,cabinet,1,2
+SVM no-bg,,rock/buio_01.jpg,low light,1,2
+SVM no-bg,,rock/buio_02.jpg,low light,1,2
+SVM no-bg,,rock/buio_03.jpg,low light,1,2
+SVM no-bg,,rock/buio_04.jpg,low light,1,2
+SVM no-bg,,rock/buio_05.jpg,low light,1,2
+SVM no-bg,,rock/scrivania_01.jpg,desk,1,2
+SVM no-bg,,rock/scrivania_02.jpg,desk,1,2
+SVM no-bg,,rock/scrivania_03.jpg,desk,1,2
+SVM no-bg,,rock/scrivania_04.jpg,desk,1,2
+SVM no-bg,,rock/scrivania_05.jpg,desk,1,2
+SVM no-bg,,scissors/armadio_01.jpg,cabinet,2,2
+SVM no-bg,,scissors/armadio_02.jpg,cabinet,2,2
+SVM no-bg,,scissors/armadio_03.jpg,cabinet,2,2
+SVM no-bg,,scissors/armadio_04.jpg,cabinet,2,2
+SVM no-bg,,scissors/armadio_05.jpg,cabinet,2,2
+SVM no-bg,,scissors/buio_01.jpg,low light,2,2
+SVM no-bg,,scissors/buio_02.jpg,low light,2,2
+SVM no-bg,,scissors/buio_03.jpg,low light,2,2
+SVM no-bg,,scissors/buio_04.jpg,low light,2,2
+SVM no-bg,,scissors/buio_05.jpg,low light,2,2
+SVM no-bg,,scissors/scrivania_01.jpg,desk,2,2
+SVM no-bg,,scissors/scrivania_02.jpg,desk,2,2
+SVM no-bg,,scissors/scrivania_03.jpg,desk,2,2
+SVM no-bg,,scissors/scrivania_04.jpg,desk,2,2
+SVM no-bg,,scissors/scrivania_05.jpg,desk,2,2
+CNN no-aug,0,paper/armadio_01.jpg,cabinet,0,0
+CNN no-aug,0,paper/armadio_02.jpg,cabinet,0,0
+CNN no-aug,0,paper/armadio_03.jpg,cabinet,0,0
+CNN no-aug,0,paper/armadio_04.jpg,cabinet,0,0
+CNN no-aug,0,paper/armadio_05.jpg,cabinet,0,0
+CNN no-aug,0,paper/buio_01.jpg,low light,0,0
+CNN no-aug,0,paper/buio_02.jpg,low light,0,0
+CNN no-aug,0,paper/buio_03.jpg,low light,0,0
+CNN no-aug,0,paper/buio_04.jpg,low light,0,0
+CNN no-aug,0,paper/buio_05.jpg,low light,0,0
+CNN no-aug,0,paper/scrivania_01.jpg,desk,0,0
+CNN no-aug,0,paper/scrivania_02.jpg,desk,0,0
+CNN no-aug,0,paper/scrivania_03.jpg,desk,0,0
+CNN no-aug,0,paper/scrivania_04.jpg,desk,0,0
+CNN no-aug,0,paper/scrivania_05.jpg,desk,0,0
+CNN no-aug,0,paper/scrivania_06.jpg,desk,0,0
+CNN no-aug,0,rock/armadio_01.jpg,cabinet,1,0
+CNN no-aug,0,rock/armadio_02.jpg,cabinet,1,0
+CNN no-aug,0,rock/armadio_03.jpg,cabinet,1,0
+CNN no-aug,0,rock/armadio_04.jpg,cabinet,1,0
+CNN no-aug,0,rock/armadio_05.jpg,cabinet,1,0
+CNN no-aug,0,rock/buio_01.jpg,low light,1,0
+CNN no-aug,0,rock/buio_02.jpg,low light,1,0
+CNN no-aug,0,rock/buio_03.jpg,low light,1,0
+CNN no-aug,0,rock/buio_04.jpg,low light,1,0
+CNN no-aug,0,rock/buio_05.jpg,low light,1,0
+CNN no-aug,0,rock/scrivania_01.jpg,desk,1,0
+CNN no-aug,0,rock/scrivania_02.jpg,desk,1,0
+CNN no-aug,0,rock/scrivania_03.jpg,desk,1,0
+CNN no-aug,0,rock/scrivania_04.jpg,desk,1,0
+CNN no-aug,0,rock/scrivania_05.jpg,desk,1,0
+CNN no-aug,0,scissors/armadio_01.jpg,cabinet,2,0
+CNN no-aug,0,scissors/armadio_02.jpg,cabinet,2,0
+CNN no-aug,0,scissors/armadio_03.jpg,cabinet,2,0
+CNN no-aug,0,scissors/armadio_04.jpg,cabinet,2,0
+CNN no-aug,0,scissors/armadio_05.jpg,cabinet,2,0
+CNN no-aug,0,scissors/buio_01.jpg,low light,2,0
+CNN no-aug,0,scissors/buio_02.jpg,low light,2,0
+CNN no-aug,0,scissors/buio_03.jpg,low light,2,0
+CNN no-aug,0,scissors/buio_04.jpg,low light,2,0
+CNN no-aug,0,scissors/buio_05.jpg,low light,2,0
+CNN no-aug,0,scissors/scrivania_01.jpg,desk,2,0
+CNN no-aug,0,scissors/scrivania_02.jpg,desk,2,0
+CNN no-aug,0,scissors/scrivania_03.jpg,desk,2,0
+CNN no-aug,0,scissors/scrivania_04.jpg,desk,2,0
+CNN no-aug,0,scissors/scrivania_05.jpg,desk,2,0
+CNN no-aug,1,paper/armadio_01.jpg,cabinet,0,0
+CNN no-aug,1,paper/armadio_02.jpg,cabinet,0,0
+CNN no-aug,1,paper/armadio_03.jpg,cabinet,0,0
+CNN no-aug,1,paper/armadio_04.jpg,cabinet,0,0
+CNN no-aug,1,paper/armadio_05.jpg,cabinet,0,0
+CNN no-aug,1,paper/buio_01.jpg,low light,0,1
+CNN no-aug,1,paper/buio_02.jpg,low light,0,1
+CNN no-aug,1,paper/buio_03.jpg,low light,0,1
+CNN no-aug,1,paper/buio_04.jpg,low light,0,1
+CNN no-aug,1,paper/buio_05.jpg,low light,0,0
+CNN no-aug,1,paper/scrivania_01.jpg,desk,0,0
+CNN no-aug,1,paper/scrivania_02.jpg,desk,0,0
+CNN no-aug,1,paper/scrivania_03.jpg,desk,0,0
+CNN no-aug,1,paper/scrivania_04.jpg,desk,0,0
+CNN no-aug,1,paper/scrivania_05.jpg,desk,0,0
+CNN no-aug,1,paper/scrivania_06.jpg,desk,0,0
+CNN no-aug,1,rock/armadio_01.jpg,cabinet,1,0
+CNN no-aug,1,rock/armadio_02.jpg,cabinet,1,0
+CNN no-aug,1,rock/armadio_03.jpg,cabinet,1,0
+CNN no-aug,1,rock/armadio_04.jpg,cabinet,1,0
+CNN no-aug,1,rock/armadio_05.jpg,cabinet,1,0
+CNN no-aug,1,rock/buio_01.jpg,low light,1,1
+CNN no-aug,1,rock/buio_02.jpg,low light,1,1
+CNN no-aug,1,rock/buio_03.jpg,low light,1,1
+CNN no-aug,1,rock/buio_04.jpg,low light,1,0
+CNN no-aug,1,rock/buio_05.jpg,low light,1,1
+CNN no-aug,1,rock/scrivania_01.jpg,desk,1,0
+CNN no-aug,1,rock/scrivania_02.jpg,desk,1,0
+CNN no-aug,1,rock/scrivania_03.jpg,desk,1,0
+CNN no-aug,1,rock/scrivania_04.jpg,desk,1,0
+CNN no-aug,1,rock/scrivania_05.jpg,desk,1,0
+CNN no-aug,1,scissors/armadio_01.jpg,cabinet,2,0
+CNN no-aug,1,scissors/armadio_02.jpg,cabinet,2,0
+CNN no-aug,1,scissors/armadio_03.jpg,cabinet,2,0
+CNN no-aug,1,scissors/armadio_04.jpg,cabinet,2,0
+CNN no-aug,1,scissors/armadio_05.jpg,cabinet,2,0
+CNN no-aug,1,scissors/buio_01.jpg,low light,2,1
+CNN no-aug,1,scissors/buio_02.jpg,low light,2,1
+CNN no-aug,1,scissors/buio_03.jpg,low light,2,1
+CNN no-aug,1,scissors/buio_04.jpg,low light,2,1
+CNN no-aug,1,scissors/buio_05.jpg,low light,2,1
+CNN no-aug,1,scissors/scrivania_01.jpg,desk,2,0
+CNN no-aug,1,scissors/scrivania_02.jpg,desk,2,0
+CNN no-aug,1,scissors/scrivania_03.jpg,desk,2,0
+CNN no-aug,1,scissors/scrivania_04.jpg,desk,2,0
+CNN no-aug,1,scissors/scrivania_05.jpg,desk,2,0
+CNN no-aug,2,paper/armadio_01.jpg,cabinet,0,0
+CNN no-aug,2,paper/armadio_02.jpg,cabinet,0,0
+CNN no-aug,2,paper/armadio_03.jpg,cabinet,0,0
+CNN no-aug,2,paper/armadio_04.jpg,cabinet,0,0
+CNN no-aug,2,paper/armadio_05.jpg,cabinet,0,0
+CNN no-aug,2,paper/buio_01.jpg,low light,0,0
+CNN no-aug,2,paper/buio_02.jpg,low light,0,0
+CNN no-aug,2,paper/buio_03.jpg,low light,0,0
+CNN no-aug,2,paper/buio_04.jpg,low light,0,0
+CNN no-aug,2,paper/buio_05.jpg,low light,0,0
+CNN no-aug,2,paper/scrivania_01.jpg,desk,0,0
+CNN no-aug,2,paper/scrivania_02.jpg,desk,0,0
+CNN no-aug,2,paper/scrivania_03.jpg,desk,0,0
+CNN no-aug,2,paper/scrivania_04.jpg,desk,0,0
+CNN no-aug,2,paper/scrivania_05.jpg,desk,0,0
+CNN no-aug,2,paper/scrivania_06.jpg,desk,0,0
+CNN no-aug,2,rock/armadio_01.jpg,cabinet,1,0
+CNN no-aug,2,rock/armadio_02.jpg,cabinet,1,0
+CNN no-aug,2,rock/armadio_03.jpg,cabinet,1,0
+CNN no-aug,2,rock/armadio_04.jpg,cabinet,1,0
+CNN no-aug,2,rock/armadio_05.jpg,cabinet,1,0
+CNN no-aug,2,rock/buio_01.jpg,low light,1,0
+CNN no-aug,2,rock/buio_02.jpg,low light,1,0
+CNN no-aug,2,rock/buio_03.jpg,low light,1,0
+CNN no-aug,2,rock/buio_04.jpg,low light,1,0
+CNN no-aug,2,rock/buio_05.jpg,low light,1,0
+CNN no-aug,2,rock/scrivania_01.jpg,desk,1,0
+CNN no-aug,2,rock/scrivania_02.jpg,desk,1,0
+CNN no-aug,2,rock/scrivania_03.jpg,desk,1,0
+CNN no-aug,2,rock/scrivania_04.jpg,desk,1,0
+CNN no-aug,2,rock/scrivania_05.jpg,desk,1,0
+CNN no-aug,2,scissors/armadio_01.jpg,cabinet,2,0
+CNN no-aug,2,scissors/armadio_02.jpg,cabinet,2,0
+CNN no-aug,2,scissors/armadio_03.jpg,cabinet,2,0
+CNN no-aug,2,scissors/armadio_04.jpg,cabinet,2,0
+CNN no-aug,2,scissors/armadio_05.jpg,cabinet,2,0
+CNN no-aug,2,scissors/buio_01.jpg,low light,2,0
+CNN no-aug,2,scissors/buio_02.jpg,low light,2,0
+CNN no-aug,2,scissors/buio_03.jpg,low light,2,0
+CNN no-aug,2,scissors/buio_04.jpg,low light,2,0
+CNN no-aug,2,scissors/buio_05.jpg,low light,2,0
+CNN no-aug,2,scissors/scrivania_01.jpg,desk,2,0
+CNN no-aug,2,scissors/scrivania_02.jpg,desk,2,0
+CNN no-aug,2,scissors/scrivania_03.jpg,desk,2,0
+CNN no-aug,2,scissors/scrivania_04.jpg,desk,2,0
+CNN no-aug,2,scissors/scrivania_05.jpg,desk,2,0
+CNN no-aug,3,paper/armadio_01.jpg,cabinet,0,0
+CNN no-aug,3,paper/armadio_02.jpg,cabinet,0,0
+CNN no-aug,3,paper/armadio_03.jpg,cabinet,0,0
+CNN no-aug,3,paper/armadio_04.jpg,cabinet,0,0
+CNN no-aug,3,paper/armadio_05.jpg,cabinet,0,0
+CNN no-aug,3,paper/buio_01.jpg,low light,0,0
+CNN no-aug,3,paper/buio_02.jpg,low light,0,1
+CNN no-aug,3,paper/buio_03.jpg,low light,0,1
+CNN no-aug,3,paper/buio_04.jpg,low light,0,1
+CNN no-aug,3,paper/buio_05.jpg,low light,0,0
+CNN no-aug,3,paper/scrivania_01.jpg,desk,0,0
+CNN no-aug,3,paper/scrivania_02.jpg,desk,0,0
+CNN no-aug,3,paper/scrivania_03.jpg,desk,0,0
+CNN no-aug,3,paper/scrivania_04.jpg,desk,0,0
+CNN no-aug,3,paper/scrivania_05.jpg,desk,0,0
+CNN no-aug,3,paper/scrivania_06.jpg,desk,0,0
+CNN no-aug,3,rock/armadio_01.jpg,cabinet,1,0
+CNN no-aug,3,rock/armadio_02.jpg,cabinet,1,0
+CNN no-aug,3,rock/armadio_03.jpg,cabinet,1,0
+CNN no-aug,3,rock/armadio_04.jpg,cabinet,1,0
+CNN no-aug,3,rock/armadio_05.jpg,cabinet,1,0
+CNN no-aug,3,rock/buio_01.jpg,low light,1,0
+CNN no-aug,3,rock/buio_02.jpg,low light,1,0
+CNN no-aug,3,rock/buio_03.jpg,low light,1,0
+CNN no-aug,3,rock/buio_04.jpg,low light,1,0
+CNN no-aug,3,rock/buio_05.jpg,low light,1,1
+CNN no-aug,3,rock/scrivania_01.jpg,desk,1,0
+CNN no-aug,3,rock/scrivania_02.jpg,desk,1,0
+CNN no-aug,3,rock/scrivania_03.jpg,desk,1,0
+CNN no-aug,3,rock/scrivania_04.jpg,desk,1,0
+CNN no-aug,3,rock/scrivania_05.jpg,desk,1,0
+CNN no-aug,3,scissors/armadio_01.jpg,cabinet,2,0
+CNN no-aug,3,scissors/armadio_02.jpg,cabinet,2,0
+CNN no-aug,3,scissors/armadio_03.jpg,cabinet,2,0
+CNN no-aug,3,scissors/armadio_04.jpg,cabinet,2,0
+CNN no-aug,3,scissors/armadio_05.jpg,cabinet,2,0
+CNN no-aug,3,scissors/buio_01.jpg,low light,2,1
+CNN no-aug,3,scissors/buio_02.jpg,low light,2,1
+CNN no-aug,3,scissors/buio_03.jpg,low light,2,1
+CNN no-aug,3,scissors/buio_04.jpg,low light,2,1
+CNN no-aug,3,scissors/buio_05.jpg,low light,2,1
+CNN no-aug,3,scissors/scrivania_01.jpg,desk,2,0
+CNN no-aug,3,scissors/scrivania_02.jpg,desk,2,0
+CNN no-aug,3,scissors/scrivania_03.jpg,desk,2,0
+CNN no-aug,3,scissors/scrivania_04.jpg,desk,2,0
+CNN no-aug,3,scissors/scrivania_05.jpg,desk,2,0
+CNN no-aug,4,paper/armadio_01.jpg,cabinet,0,0
+CNN no-aug,4,paper/armadio_02.jpg,cabinet,0,0
+CNN no-aug,4,paper/armadio_03.jpg,cabinet,0,0
+CNN no-aug,4,paper/armadio_04.jpg,cabinet,0,0
+CNN no-aug,4,paper/armadio_05.jpg,cabinet,0,0
+CNN no-aug,4,paper/buio_01.jpg,low light,0,0
+CNN no-aug,4,paper/buio_02.jpg,low light,0,0
+CNN no-aug,4,paper/buio_03.jpg,low light,0,0
+CNN no-aug,4,paper/buio_04.jpg,low light,0,0
+CNN no-aug,4,paper/buio_05.jpg,low light,0,0
+CNN no-aug,4,paper/scrivania_01.jpg,desk,0,0
+CNN no-aug,4,paper/scrivania_02.jpg,desk,0,0
+CNN no-aug,4,paper/scrivania_03.jpg,desk,0,0
+CNN no-aug,4,paper/scrivania_04.jpg,desk,0,0
+CNN no-aug,4,paper/scrivania_05.jpg,desk,0,0
+CNN no-aug,4,paper/scrivania_06.jpg,desk,0,0
+CNN no-aug,4,rock/armadio_01.jpg,cabinet,1,0
+CNN no-aug,4,rock/armadio_02.jpg,cabinet,1,0
+CNN no-aug,4,rock/armadio_03.jpg,cabinet,1,0
+CNN no-aug,4,rock/armadio_04.jpg,cabinet,1,0
+CNN no-aug,4,rock/armadio_05.jpg,cabinet,1,0
+CNN no-aug,4,rock/buio_01.jpg,low light,1,0
+CNN no-aug,4,rock/buio_02.jpg,low light,1,0
+CNN no-aug,4,rock/buio_03.jpg,low light,1,0
+CNN no-aug,4,rock/buio_04.jpg,low light,1,0
+CNN no-aug,4,rock/buio_05.jpg,low light,1,0
+CNN no-aug,4,rock/scrivania_01.jpg,desk,1,0
+CNN no-aug,4,rock/scrivania_02.jpg,desk,1,0
+CNN no-aug,4,rock/scrivania_03.jpg,desk,1,0
+CNN no-aug,4,rock/scrivania_04.jpg,desk,1,0
+CNN no-aug,4,rock/scrivania_05.jpg,desk,1,0
+CNN no-aug,4,scissors/armadio_01.jpg,cabinet,2,0
+CNN no-aug,4,scissors/armadio_02.jpg,cabinet,2,0
+CNN no-aug,4,scissors/armadio_03.jpg,cabinet,2,0
+CNN no-aug,4,scissors/armadio_04.jpg,cabinet,2,0
+CNN no-aug,4,scissors/armadio_05.jpg,cabinet,2,0
+CNN no-aug,4,scissors/buio_01.jpg,low light,2,0
+CNN no-aug,4,scissors/buio_02.jpg,low light,2,0
+CNN no-aug,4,scissors/buio_03.jpg,low light,2,0
+CNN no-aug,4,scissors/buio_04.jpg,low light,2,0
+CNN no-aug,4,scissors/buio_05.jpg,low light,2,0
+CNN no-aug,4,scissors/scrivania_01.jpg,desk,2,0
+CNN no-aug,4,scissors/scrivania_02.jpg,desk,2,0
+CNN no-aug,4,scissors/scrivania_03.jpg,desk,2,0
+CNN no-aug,4,scissors/scrivania_04.jpg,desk,2,0
+CNN no-aug,4,scissors/scrivania_05.jpg,desk,2,0
+CNN aug,0,paper/armadio_01.jpg,cabinet,0,0
+CNN aug,0,paper/armadio_02.jpg,cabinet,0,0
+CNN aug,0,paper/armadio_03.jpg,cabinet,0,0
+CNN aug,0,paper/armadio_04.jpg,cabinet,0,0
+CNN aug,0,paper/armadio_05.jpg,cabinet,0,0
+CNN aug,0,paper/buio_01.jpg,low light,0,1
+CNN aug,0,paper/buio_02.jpg,low light,0,1
+CNN aug,0,paper/buio_03.jpg,low light,0,1
+CNN aug,0,paper/buio_04.jpg,low light,0,1
+CNN aug,0,paper/buio_05.jpg,low light,0,1
+CNN aug,0,paper/scrivania_01.jpg,desk,0,0
+CNN aug,0,paper/scrivania_02.jpg,desk,0,0
+CNN aug,0,paper/scrivania_03.jpg,desk,0,0
+CNN aug,0,paper/scrivania_04.jpg,desk,0,0
+CNN aug,0,paper/scrivania_05.jpg,desk,0,0
+CNN aug,0,paper/scrivania_06.jpg,desk,0,0
+CNN aug,0,rock/armadio_01.jpg,cabinet,1,0
+CNN aug,0,rock/armadio_02.jpg,cabinet,1,0
+CNN aug,0,rock/armadio_03.jpg,cabinet,1,0
+CNN aug,0,rock/armadio_04.jpg,cabinet,1,0
+CNN aug,0,rock/armadio_05.jpg,cabinet,1,1
+CNN aug,0,rock/buio_01.jpg,low light,1,1
+CNN aug,0,rock/buio_02.jpg,low light,1,1
+CNN aug,0,rock/buio_03.jpg,low light,1,1
+CNN aug,0,rock/buio_04.jpg,low light,1,1
+CNN aug,0,rock/buio_05.jpg,low light,1,1
+CNN aug,0,rock/scrivania_01.jpg,desk,1,1
+CNN aug,0,rock/scrivania_02.jpg,desk,1,1
+CNN aug,0,rock/scrivania_03.jpg,desk,1,1
+CNN aug,0,rock/scrivania_04.jpg,desk,1,1
+CNN aug,0,rock/scrivania_05.jpg,desk,1,1
+CNN aug,0,scissors/armadio_01.jpg,cabinet,2,0
+CNN aug,0,scissors/armadio_02.jpg,cabinet,2,0
+CNN aug,0,scissors/armadio_03.jpg,cabinet,2,0
+CNN aug,0,scissors/armadio_04.jpg,cabinet,2,0
+CNN aug,0,scissors/armadio_05.jpg,cabinet,2,0
+CNN aug,0,scissors/buio_01.jpg,low light,2,1
+CNN aug,0,scissors/buio_02.jpg,low light,2,1
+CNN aug,0,scissors/buio_03.jpg,low light,2,1
+CNN aug,0,scissors/buio_04.jpg,low light,2,1
+CNN aug,0,scissors/buio_05.jpg,low light,2,1
+CNN aug,0,scissors/scrivania_01.jpg,desk,2,0
+CNN aug,0,scissors/scrivania_02.jpg,desk,2,0
+CNN aug,0,scissors/scrivania_03.jpg,desk,2,0
+CNN aug,0,scissors/scrivania_04.jpg,desk,2,0
+CNN aug,0,scissors/scrivania_05.jpg,desk,2,0
+CNN aug,1,paper/armadio_01.jpg,cabinet,0,0
+CNN aug,1,paper/armadio_02.jpg,cabinet,0,0
+CNN aug,1,paper/armadio_03.jpg,cabinet,0,0
+CNN aug,1,paper/armadio_04.jpg,cabinet,0,0
+CNN aug,1,paper/armadio_05.jpg,cabinet,0,0
+CNN aug,1,paper/buio_01.jpg,low light,0,1
+CNN aug,1,paper/buio_02.jpg,low light,0,1
+CNN aug,1,paper/buio_03.jpg,low light,0,1
+CNN aug,1,paper/buio_04.jpg,low light,0,1
+CNN aug,1,paper/buio_05.jpg,low light,0,1
+CNN aug,1,paper/scrivania_01.jpg,desk,0,0
+CNN aug,1,paper/scrivania_02.jpg,desk,0,0
+CNN aug,1,paper/scrivania_03.jpg,desk,0,0
+CNN aug,1,paper/scrivania_04.jpg,desk,0,0
+CNN aug,1,paper/scrivania_05.jpg,desk,0,0
+CNN aug,1,paper/scrivania_06.jpg,desk,0,0
+CNN aug,1,rock/armadio_01.jpg,cabinet,1,0
+CNN aug,1,rock/armadio_02.jpg,cabinet,1,0
+CNN aug,1,rock/armadio_03.jpg,cabinet,1,0
+CNN aug,1,rock/armadio_04.jpg,cabinet,1,0
+CNN aug,1,rock/armadio_05.jpg,cabinet,1,0
+CNN aug,1,rock/buio_01.jpg,low light,1,1
+CNN aug,1,rock/buio_02.jpg,low light,1,1
+CNN aug,1,rock/buio_03.jpg,low light,1,1
+CNN aug,1,rock/buio_04.jpg,low light,1,1
+CNN aug,1,rock/buio_05.jpg,low light,1,1
+CNN aug,1,rock/scrivania_01.jpg,desk,1,1
+CNN aug,1,rock/scrivania_02.jpg,desk,1,0
+CNN aug,1,rock/scrivania_03.jpg,desk,1,0
+CNN aug,1,rock/scrivania_04.jpg,desk,1,0
+CNN aug,1,rock/scrivania_05.jpg,desk,1,0
+CNN aug,1,scissors/armadio_01.jpg,cabinet,2,0
+CNN aug,1,scissors/armadio_02.jpg,cabinet,2,0
+CNN aug,1,scissors/armadio_03.jpg,cabinet,2,0
+CNN aug,1,scissors/armadio_04.jpg,cabinet,2,0
+CNN aug,1,scissors/armadio_05.jpg,cabinet,2,0
+CNN aug,1,scissors/buio_01.jpg,low light,2,1
+CNN aug,1,scissors/buio_02.jpg,low light,2,1
+CNN aug,1,scissors/buio_03.jpg,low light,2,1
+CNN aug,1,scissors/buio_04.jpg,low light,2,1
+CNN aug,1,scissors/buio_05.jpg,low light,2,1
+CNN aug,1,scissors/scrivania_01.jpg,desk,2,0
+CNN aug,1,scissors/scrivania_02.jpg,desk,2,0
+CNN aug,1,scissors/scrivania_03.jpg,desk,2,0
+CNN aug,1,scissors/scrivania_04.jpg,desk,2,0
+CNN aug,1,scissors/scrivania_05.jpg,desk,2,0
+CNN aug,2,paper/armadio_01.jpg,cabinet,0,0
+CNN aug,2,paper/armadio_02.jpg,cabinet,0,0
+CNN aug,2,paper/armadio_03.jpg,cabinet,0,0
+CNN aug,2,paper/armadio_04.jpg,cabinet,0,0
+CNN aug,2,paper/armadio_05.jpg,cabinet,0,0
+CNN aug,2,paper/buio_01.jpg,low light,0,1
+CNN aug,2,paper/buio_02.jpg,low light,0,1
+CNN aug,2,paper/buio_03.jpg,low light,0,1
+CNN aug,2,paper/buio_04.jpg,low light,0,1
+CNN aug,2,paper/buio_05.jpg,low light,0,1
+CNN aug,2,paper/scrivania_01.jpg,desk,0,0
+CNN aug,2,paper/scrivania_02.jpg,desk,0,0
+CNN aug,2,paper/scrivania_03.jpg,desk,0,0
+CNN aug,2,paper/scrivania_04.jpg,desk,0,0
+CNN aug,2,paper/scrivania_05.jpg,desk,0,0
+CNN aug,2,paper/scrivania_06.jpg,desk,0,0
+CNN aug,2,rock/armadio_01.jpg,cabinet,1,0
+CNN aug,2,rock/armadio_02.jpg,cabinet,1,0
+CNN aug,2,rock/armadio_03.jpg,cabinet,1,0
+CNN aug,2,rock/armadio_04.jpg,cabinet,1,0
+CNN aug,2,rock/armadio_05.jpg,cabinet,1,0
+CNN aug,2,rock/buio_01.jpg,low light,1,1
+CNN aug,2,rock/buio_02.jpg,low light,1,1
+CNN aug,2,rock/buio_03.jpg,low light,1,1
+CNN aug,2,rock/buio_04.jpg,low light,1,1
+CNN aug,2,rock/buio_05.jpg,low light,1,1
+CNN aug,2,rock/scrivania_01.jpg,desk,1,0
+CNN aug,2,rock/scrivania_02.jpg,desk,1,0
+CNN aug,2,rock/scrivania_03.jpg,desk,1,0
+CNN aug,2,rock/scrivania_04.jpg,desk,1,0
+CNN aug,2,rock/scrivania_05.jpg,desk,1,0
+CNN aug,2,scissors/armadio_01.jpg,cabinet,2,0
+CNN aug,2,scissors/armadio_02.jpg,cabinet,2,0
+CNN aug,2,scissors/armadio_03.jpg,cabinet,2,0
+CNN aug,2,scissors/armadio_04.jpg,cabinet,2,0
+CNN aug,2,scissors/armadio_05.jpg,cabinet,2,0
+CNN aug,2,scissors/buio_01.jpg,low light,2,1
+CNN aug,2,scissors/buio_02.jpg,low light,2,1
+CNN aug,2,scissors/buio_03.jpg,low light,2,1
+CNN aug,2,scissors/buio_04.jpg,low light,2,1
+CNN aug,2,scissors/buio_05.jpg,low light,2,1
+CNN aug,2,scissors/scrivania_01.jpg,desk,2,0
+CNN aug,2,scissors/scrivania_02.jpg,desk,2,0
+CNN aug,2,scissors/scrivania_03.jpg,desk,2,0
+CNN aug,2,scissors/scrivania_04.jpg,desk,2,0
+CNN aug,2,scissors/scrivania_05.jpg,desk,2,0
+CNN aug,3,paper/armadio_01.jpg,cabinet,0,0
+CNN aug,3,paper/armadio_02.jpg,cabinet,0,0
+CNN aug,3,paper/armadio_03.jpg,cabinet,0,0
+CNN aug,3,paper/armadio_04.jpg,cabinet,0,0
+CNN aug,3,paper/armadio_05.jpg,cabinet,0,0
+CNN aug,3,paper/buio_01.jpg,low light,0,1
+CNN aug,3,paper/buio_02.jpg,low light,0,1
+CNN aug,3,paper/buio_03.jpg,low light,0,1
+CNN aug,3,paper/buio_04.jpg,low light,0,1
+CNN aug,3,paper/buio_05.jpg,low light,0,1
+CNN aug,3,paper/scrivania_01.jpg,desk,0,0
+CNN aug,3,paper/scrivania_02.jpg,desk,0,0
+CNN aug,3,paper/scrivania_03.jpg,desk,0,0
+CNN aug,3,paper/scrivania_04.jpg,desk,0,0
+CNN aug,3,paper/scrivania_05.jpg,desk,0,0
+CNN aug,3,paper/scrivania_06.jpg,desk,0,0
+CNN aug,3,rock/armadio_01.jpg,cabinet,1,0
+CNN aug,3,rock/armadio_02.jpg,cabinet,1,0
+CNN aug,3,rock/armadio_03.jpg,cabinet,1,0
+CNN aug,3,rock/armadio_04.jpg,cabinet,1,0
+CNN aug,3,rock/armadio_05.jpg,cabinet,1,0
+CNN aug,3,rock/buio_01.jpg,low light,1,1
+CNN aug,3,rock/buio_02.jpg,low light,1,1
+CNN aug,3,rock/buio_03.jpg,low light,1,1
+CNN aug,3,rock/buio_04.jpg,low light,1,1
+CNN aug,3,rock/buio_05.jpg,low light,1,1
+CNN aug,3,rock/scrivania_01.jpg,desk,1,1
+CNN aug,3,rock/scrivania_02.jpg,desk,1,0
+CNN aug,3,rock/scrivania_03.jpg,desk,1,1
+CNN aug,3,rock/scrivania_04.jpg,desk,1,0
+CNN aug,3,rock/scrivania_05.jpg,desk,1,0
+CNN aug,3,scissors/armadio_01.jpg,cabinet,2,0
+CNN aug,3,scissors/armadio_02.jpg,cabinet,2,0
+CNN aug,3,scissors/armadio_03.jpg,cabinet,2,0
+CNN aug,3,scissors/armadio_04.jpg,cabinet,2,0
+CNN aug,3,scissors/armadio_05.jpg,cabinet,2,0
+CNN aug,3,scissors/buio_01.jpg,low light,2,1
+CNN aug,3,scissors/buio_02.jpg,low light,2,1
+CNN aug,3,scissors/buio_03.jpg,low light,2,1
+CNN aug,3,scissors/buio_04.jpg,low light,2,1
+CNN aug,3,scissors/buio_05.jpg,low light,2,1
+CNN aug,3,scissors/scrivania_01.jpg,desk,2,0
+CNN aug,3,scissors/scrivania_02.jpg,desk,2,0
+CNN aug,3,scissors/scrivania_03.jpg,desk,2,0
+CNN aug,3,scissors/scrivania_04.jpg,desk,2,0
+CNN aug,3,scissors/scrivania_05.jpg,desk,2,0
+CNN aug,4,paper/armadio_01.jpg,cabinet,0,0
+CNN aug,4,paper/armadio_02.jpg,cabinet,0,0
+CNN aug,4,paper/armadio_03.jpg,cabinet,0,0
+CNN aug,4,paper/armadio_04.jpg,cabinet,0,0
+CNN aug,4,paper/armadio_05.jpg,cabinet,0,0
+CNN aug,4,paper/buio_01.jpg,low light,0,1
+CNN aug,4,paper/buio_02.jpg,low light,0,1
+CNN aug,4,paper/buio_03.jpg,low light,0,1
+CNN aug,4,paper/buio_04.jpg,low light,0,1
+CNN aug,4,paper/buio_05.jpg,low light,0,1
+CNN aug,4,paper/scrivania_01.jpg,desk,0,0
+CNN aug,4,paper/scrivania_02.jpg,desk,0,0
+CNN aug,4,paper/scrivania_03.jpg,desk,0,0
+CNN aug,4,paper/scrivania_04.jpg,desk,0,0
+CNN aug,4,paper/scrivania_05.jpg,desk,0,0
+CNN aug,4,paper/scrivania_06.jpg,desk,0,0
+CNN aug,4,rock/armadio_01.jpg,cabinet,1,0
+CNN aug,4,rock/armadio_02.jpg,cabinet,1,0
+CNN aug,4,rock/armadio_03.jpg,cabinet,1,0
+CNN aug,4,rock/armadio_04.jpg,cabinet,1,0
+CNN aug,4,rock/armadio_05.jpg,cabinet,1,0
+CNN aug,4,rock/buio_01.jpg,low light,1,1
+CNN aug,4,rock/buio_02.jpg,low light,1,1
+CNN aug,4,rock/buio_03.jpg,low light,1,1
+CNN aug,4,rock/buio_04.jpg,low light,1,1
+CNN aug,4,rock/buio_05.jpg,low light,1,1
+CNN aug,4,rock/scrivania_01.jpg,desk,1,0
+CNN aug,4,rock/scrivania_02.jpg,desk,1,0
+CNN aug,4,rock/scrivania_03.jpg,desk,1,0
+CNN aug,4,rock/scrivania_04.jpg,desk,1,0
+CNN aug,4,rock/scrivania_05.jpg,desk,1,0
+CNN aug,4,scissors/armadio_01.jpg,cabinet,2,0
+CNN aug,4,scissors/armadio_02.jpg,cabinet,2,0
+CNN aug,4,scissors/armadio_03.jpg,cabinet,2,0
+CNN aug,4,scissors/armadio_04.jpg,cabinet,2,0
+CNN aug,4,scissors/armadio_05.jpg,cabinet,2,0
+CNN aug,4,scissors/buio_01.jpg,low light,2,1
+CNN aug,4,scissors/buio_02.jpg,low light,2,1
+CNN aug,4,scissors/buio_03.jpg,low light,2,1
+CNN aug,4,scissors/buio_04.jpg,low light,2,1
+CNN aug,4,scissors/buio_05.jpg,low light,2,1
+CNN aug,4,scissors/scrivania_01.jpg,desk,2,0
+CNN aug,4,scissors/scrivania_02.jpg,desk,2,0
+CNN aug,4,scissors/scrivania_03.jpg,desk,2,0
+CNN aug,4,scissors/scrivania_04.jpg,desk,2,0
+CNN aug,4,scissors/scrivania_05.jpg,desk,2,0
