@@ -1,0 +1,11 @@
+comparison,seed,model_a,model_b,acc_a,acc_b,b,c,p_value,p_bonferroni
+MobileNet vs CNN no-aug,0,MobileNet seed 0,CNN no-aug seed 0,0.9969325153374233,0.9877300613496932,4,1,0.375,1.0
+MobileNet vs SVM no-bg,0,MobileNet seed 0,SVM no-bg,0.9969325153374233,0.9877300613496932,4,1,0.375,1.0
+MobileNet vs CNN no-aug,1,MobileNet seed 1,CNN no-aug seed 1,0.9969325153374233,0.9815950920245399,6,1,0.125,1.0
+MobileNet vs SVM no-bg,1,MobileNet seed 1,SVM no-bg,0.9969325153374233,0.9877300613496932,4,1,0.375,1.0
+MobileNet vs CNN no-aug,2,MobileNet seed 2,CNN no-aug seed 2,0.9938650306748467,0.9846625766871165,5,2,0.453125,1.0
+MobileNet vs SVM no-bg,2,MobileNet seed 2,SVM no-bg,0.9938650306748467,0.9877300613496932,3,1,0.625,1.0
+MobileNet vs CNN no-aug,3,MobileNet seed 3,CNN no-aug seed 3,0.99079754601227,0.9815950920245399,5,2,0.453125,1.0
+MobileNet vs SVM no-bg,3,MobileNet seed 3,SVM no-bg,0.99079754601227,0.9877300613496932,3,2,1.0,1.0
+MobileNet vs CNN no-aug,4,MobileNet seed 4,CNN no-aug seed 4,0.99079754601227,0.9877300613496932,4,3,1.0,1.0
+MobileNet vs SVM no-bg,4,MobileNet seed 4,SVM no-bg,0.99079754601227,0.9877300613496932,3,2,1.0,1.0
