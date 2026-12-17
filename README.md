@@ -18,8 +18,27 @@ with PCA + SVM. For this reason the project looks mainly at:
 
 1. How much does a small CNN improve over simple baselines (PCA + logistic regression / KNN / SVM)?
 2. Does data augmentation help, on the test set and on new photos?
-3. How much do the models get worse when the background and the lighting change?
+3. How much do the models get worse when the background and the lighting change, and can training on random
+   backgrounds correct it?
 4. (extra) How does MobileNet compare with the small CNN in accuracy, training time and size?
+
+## Main results
+
+| Model | Accuracy, test set | Accuracy, new photos |
+|---|---|---|
+| SVM | 0.939 | 0.326 |
+| SVM, green background removed | 0.988 | 0.326 |
+| Small CNN | 0.985 | 0.339 |
+| Small CNN with augmentation | 0.975 | 0.387 |
+| Small CNN, random backgrounds and light | 0.980 | 0.496 |
+| MobileNetV2 (pre-trained) | 0.994 | 0.739 |
+| MobileNetV2, random backgrounds and light | 0.992 | 0.752 |
+
+The new photos are 46 pictures of my own hand, with other backgrounds and less light. All the models trained
+only on this dataset drop to the level of random guessing, first of all because the background is not green.
+Training on random backgrounds fixes this when only the background changes (on a wood background the CNN goes from
+0.325 to 0.807), but on my photos it helps only in part.
+The details are in the report, in the `report/` folder.
 
 ## Structure
 
@@ -36,4 +55,8 @@ data.nosync/      dataset (not in the repository)
 
 1. Create the environment with [uv](https://docs.astral.sh/uv/) (`uv sync`) or with pip (`pip install -r requirements.txt`).
 2. Download the dataset from Kaggle and unzip it in `data.nosync/rockpaperscissors/`.
-3. Run the notebooks in `notebooks/` in order.
+3. Run the notebooks in `notebooks/` in order. The trained models are not in the repository: notebooks 04, 05, 08
+   and 09 create them.
+
+Notebooks 07, 08 and 09 also use my 46 photos, which are not in the repository for privacy reasons.
+Their outputs are saved in the notebooks.
